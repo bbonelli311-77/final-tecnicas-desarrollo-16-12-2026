@@ -2,7 +2,7 @@
 #include <assert.h>
 #include <stdio.h>
 #include "reactor.h"
-
+// LAS RESPUESTAS DE CAJA NEGRA ESTAN EN EL PDF
 int main(void) {
 
 
