@@ -1,4 +1,4 @@
-#ifdef REACTOR_H
+#ifndef REACTOR_H
 #define REACTOR_H
 # define SUCCESS 0
 # define ERR_NULL_POINTER -1
@@ -15,5 +15,13 @@ typedef struct {
     int cantidad_lecturas;
     int capacidad_maxima;
 } Reactor;
+int crear_reactor(Reactor *const reac, const int id_sensor,const int capacidad_maxima);
 
+int registrar_lectura_directa(Reactor *const reac, const int temperatura,int *const lectura_guardada);
+
+int registrar_lectura_calibrada(Reactor *const reac, const int temperatura_cruda, const int offset_calibracion,int *const lectura_calibrada);
+
+int evaluar_estabilidad_termica(const int temp_celsius);
+
+int destruir_reactor(Reactor *const reac);
 #endif 
